@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Découvrez les services d'ObedTech : création d'applications web sur mesure, maintenance informatique professionnelle et vente de matériel électronique de qualité.">
+    <title>Services | ObedTech</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- CSS Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header / Navigation -->
+    <header class="header">
+        <div class="container navbar-container">
+            <a href="index.html" class="logo" id="nav-logo" aria-label="ObedTech Accueil">
+                <!-- Premium SVG Logo -->
+                <svg width="180" height="40" viewBox="0 0 180 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="blue-gradient" x1="0" y1="0" x2="1" y2="0">
+                            <stop offset="0%" stop-color="#0066FF" />
+                            <stop offset="100%" stop-color="#0052D4" />
+                        </linearGradient>
+                        <linearGradient id="orange-gradient" x1="0" y1="0" x2="1" y2="0">
+                            <stop offset="0%" stop-color="#FF5E00" />
+                            <stop offset="100%" stop-color="#FF8C00" />
+                        </linearGradient>
+                        <linearGradient id="line-gradient" x1="0" y1="0" x2="1" y2="0">
+                            <stop offset="0%" stop-color="#0066FF" />
+                            <stop offset="50%" stop-color="#FF5E00" />
+                            <stop offset="100%" stop-color="#FF5E00" stop-opacity="0" />
+                        </linearGradient>
+                    </defs>
+                    <text x="5" y="28" font-family="'Outfit', sans-serif" font-weight="800" font-size="26"
+                        fill="url(#blue-gradient)">Obed</text>
+                    <text x="72" y="28" font-family="'Outfit', sans-serif" font-weight="800" font-size="26"
+                        fill="url(#orange-gradient)">Tech</text>
+                    <!-- Custom decorative dot -->
+                    <circle cx="138" cy="23" r="4.5" fill="#FF5E00" />
+                    <!-- Underline glow bar -->
+                    <rect x="5" y="34" width="138" height="3" rx="1.5" fill="url(#line-gradient)" />
+                </svg>
+            </a>
+
+            <!-- Navigation Links -->
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Accueil</a></li>
+                    <li><a href="services.html" class="nav-link active">Services</a></li>
+                    <li><a href="about.html" class="nav-link">À Propos</a></li>
+                    <li><a href="contact.html" class="nav-link nav-btn">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- Toggle Burger Menu (Mobile) -->
+            <button class="burger-menu" id="burger-menu" aria-label="Ouvrir le menu" aria-expanded="false">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Subpage Hero Header -->
+    <section class="subpage-hero">
+        <div class="container">
+            <h1 class="animate-fade-in">Nos Services</h1>
+            <p class="animate-fade-in-delay">Des solutions technologiques d'excellence adaptées à vos défis</p>
+            <div class="hero-line-accent" style="margin: 1.5rem auto 0 auto;"></div>
+        </div>
+    </section>
+
+    <main>
+        <!-- Services Section -->
+        <section class="services-page-section">
+            <div class="container">
+                <div class="services-grid">
+                    <!-- Card 1: Web App Development -->
+                    <a href="web-development.html" class="service-card" id="card-web">
+                        <div class="card-image-container">
+                            <img src="assets/35d60ccffbaf7b3b1cb68fc9eb144cd8.jpg" alt="Création d'applications Web"
+                                class="card-img" loading="lazy">
+                            <div class="card-overlay"></div>
+                        </div>
+                        <div class="card-content">
+                            <div class="card-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                                    <line x1="8" y1="21" x2="16" y2="21"></line>
+                                    <line x1="12" y1="17" x2="12" y2="21"></line>
+                                </svg>
+                            </div>
+                            <h3>Création d'applications Web</h3>
+                            <p class="card-desc">Conception de plateformes et sites web dynamiques, réactifs,
+                                performants et orientés vers l'expérience utilisateur (UI/UX). Nous utilisons les
+                                technologies les plus performantes pour garantir vitesse et référencement naturel
+                                optimal.</p>
+                        </div>
+                    </a>
+
+                    <!-- Card 2: IT Maintenance -->
+                    <a href="it-maintenance.html" class="service-card" id="card-maintenance">
+                        <div class="card-image-container">
+                            <img src="assets/ba9828f1dedbac62fde7444b2aab978a.jpg" alt="Maintenance Informatique"
+                                class="card-img" loading="lazy">
+                            <div class="card-overlay"></div>
+                        </div>
+                        <div class="card-content">
+                            <div class="card-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path
+                                        d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z">
+                                    </path>
+                                </svg>
+                            </div>
+                            <h3>Maintenance Informatique</h3>
+                            <span class="card-subtext">(Résolution des problèmes informatiques)</span>
+                            <p class="card-desc">Diagnostic, réparation, maintenance préventive et curative de vos parcs
+                                informatiques et serveurs pour garantir leur continuité. Nous intervenons rapidement en
+                                physique ou à distance pour débloquer votre activité.</p>
+                        </div>
+                    </a>
+
+                    <!-- Card 3: Electronics Sales -->
+                    <a href="electronics-sales.html" class="service-card" id="card-sales">
+                        <div class="card-image-container">
+                            <img src="assets/service_electronics.png" alt="Vente d'appareils électroniques"
+                                class="card-img" loading="lazy">
+                            <div class="card-overlay"></div>
+                        </div>
+                        <div class="card-content">
+                            <div class="card-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect>
+                                    <line x1="12" y1="18" x2="12.01" y2="18"></line>
+                                </svg>
+                            </div>
+                            <h3>Vente de Matériel Informatique &amp; Électronique <span style="display:block; font-size: 0.95rem; font-weight: 600; color: var(--color-primary); margin-top: 0.25rem;">(Laptops Professionnels Garantis)</span></h3>
+                            <p class="card-desc">Vente de matériel informatique de haute qualité (laptops, desktops,
+                                accessoires) adapté aux exigences professionnelles et personnelles. Nos conseillers vous
+                                guident vers le choix du matériel le plus robuste et le plus performant pour votre
+                                budget.</p>
+                        </div>
+                    </a>
+
+                    <!-- Card 4: IT Training -->
+                    <a href="it-training.html" class="service-card" id="card-training">
+                        <div class="card-image-container">
+                            <img src="assets/92bb7a08084345df9e4d7b79d0ea2797.jpg" alt="Formation Informatique"
+                                class="card-img" loading="lazy">
+                            <div class="card-overlay"></div>
+                        </div>
+                        <div class="card-content">
+                            <div class="card-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                                    <path d="M6 12.5V16a6 6 0 0 0 12 0v-3.5"></path>
+                                </svg>
+                            </div>
+                            <h3>Formation Informatique</h3>
+                            <p class="card-desc">Cours d'initiation et de perfectionnement aux outils bureautiques, à la
+                                programmation et au développement de logiciels. Nous concevons des modules adaptés à
+                                votre rythme pour vous aider à maîtriser le monde numérique.</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Clean Shared Footer -->
+    <footer class="simple-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-info">
+                    <h3>ObedTech</h3>
+                    <p>Solutions numériques et digitales sur mesure.</p>
+                </div>
+                <div class="footer-links">
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="about.html">À Propos</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-socials">
+                    <div class="social-icons">
+                        <a href="https://facebook.com" class="social-icon fb" target="_blank" rel="noopener noreferrer"
+                            aria-label="Facebook"><svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M9 8H7v3h2v9h4v-9h3.6l.4-3H13V6c0-.5.5-1 1-1h3V2h-4c-2.8 0-5 2.2-5 5v1z" />
+                            </svg></a>
+                        <a href="https://youtube.com" class="social-icon yt" target="_blank" rel="noopener noreferrer"
+                            aria-label="YouTube"><svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M23.5 12.4c0 0-.2-1.7-.9-2.5a3.1 3.1 0 0 0-2.2-2.2C18.4 7.2 12 7.2 12 7.2s-6.4 0-8.4.5a3.1 3.1 0 0 0-2.2 2.2c-.7.8-.9 2.5-.9 2.5s-.2 1.6-.2 3.2v1.5c0 1.6.2 3.2.2 3.2s.2 1.7.9 2.5a3.1 3.1 0 0 0 2.2 2.2c2 .5 8.4.5 8.4.5s6.4 0 8.4-.5a3.1 3.1 0 0 0 2.2-2.2c.7-.8.9-2.5.9-2.5s.2-1.6.2-3.2v-1.5c0-1.6-.2-3.2-.2-3.2zM9.5 15.6V8.4l6.3 3.6-6.3 3.6z" />
+                            </svg></a>
+                        <a href="https://instagram.com" class="social-icon ig" target="_blank" rel="noopener noreferrer"
+                            aria-label="Instagram"><svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M12 2.1c3.2 0 3.6 0 4.9.1 1.2.1 1.8.3 2.2.5.6.2 1 .5 1.4 1 .5.4.8.8 1 1.4.2.4.4 1 .5 2.2.1 1.3.1 1.6.1 4.9s0 3.6-.1 4.9c-.1 1.2-.3 1.8-.5 2.2-.2.6-.5 1-1 1.4-.4.5-.8.8-1.4 1-.4.2-1 .4-2.2.5-1.3.1-1.6.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.8-.3-2.2-.5-.6-.2-1-.5-1.4-1-.5-.4-.8-.8-1-1.4-.2-.4-.4-1-.5-2.2-.1-1.3-.1-1.6-.1-4.9s0-3.6.1-4.9c.1-1.2.3-1.8.5-2.2.2-.6.5-1 1-1.4.4-.5.8-.8 1.4-1 .4-.2 1-.4 2.2-.5 1.3-.1 1.6-.1 4.9-.1M12 0C8.7 0 8.3 0 7 0 5.8.1 4.9.3 4.1.6c-.8.3-1.5.8-2.2 1.5S.9 3.3.6 4.1c-.3.8-.5 1.7-.5 2.9C0 8.3 0 8.7 0 12s0 3.7.1 5c.1 1.2.3 2.1.6 2.9.3.8.8 1.5 1.5 2.2s1.4 1.2 2.2 1.5c.8.3 1.7.5 2.9.5 1.3.1 1.7.1 5 .1s3.7 0 5-.1c1.2-.1 2.1-.3 2.9-.6.8-.3 1.5-.8 2.2-1.5s1.2-1.4 1.5-2.2c.3-.8.5-1.7.5-2.9.1-1.3.1-1.7.1-5s0-3.7-.1-5c-.1-1.2-.3-2.1-.6-2.9-.3-.8-.8-1.5-1.5-2.2s-1.4-1.2-2.2-1.5c-.8-.3-1.7-.5-2.9-.5-1.3-.1-1.7-.1-5-.1zM12 5.8a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4zM12 16c-2.2 0-4-1.8-4-4s1.8-4 4-4 4 1.8 4 4-1.8 4-4 4zm6.4-10.4a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z" />
+                            </svg></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 ObedTech. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript File -->
+    <script src="app.js"></script>
+</body>
+
+</html>

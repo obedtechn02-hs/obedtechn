@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="ObedTech - Transformez vos idées en solutions numériques et digitales. Création de site web, maintenance informatique et vente d'appareils électroniques.">
+    <title>ObedTech | Solutions Numériques et Digitales</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&amp;display=swap"
+        rel="stylesheet">
+    <!-- CSS Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header / Navigation -->
+    <header class="header">
+        <div class="container navbar-container">
+            <a href="index.html" class="logo" id="nav-logo" aria-label="ObedTech Accueil">
+                <!-- Premium SVG Logo -->
+                <svg width="180" height="40" viewBox="0 0 180 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="blue-gradient" x1="0" y1="0" x2="1" y2="0">
+                            <stop offset="0%" stop-color="#0066FF" />
+                            <stop offset="100%" stop-color="#0052D4" />
+                        </linearGradient>
+                        <linearGradient id="orange-gradient" x1="0" y1="0" x2="1" y2="0">
+                            <stop offset="0%" stop-color="#FF5E00" />
+                            <stop offset="100%" stop-color="#FF8C00" />
+                        </linearGradient>
+                        <linearGradient id="line-gradient" x1="0" y1="0" x2="1" y2="0">
+                            <stop offset="0%" stop-color="#0066FF" />
+                            <stop offset="50%" stop-color="#FF5E00" />
+                            <stop offset="100%" stop-color="#FF5E00" stop-opacity="0" />
+                        </linearGradient>
+                    </defs>
+                    <text x="5" y="28" font-family="'Outfit', sans-serif" font-weight="800" font-size="26"
+                        fill="url(#blue-gradient)">Obed</text>
+                    <text x="72" y="28" font-family="'Outfit', sans-serif" font-weight="800" font-size="26"
+                        fill="url(#orange-gradient)">Tech</text>
+                    <!-- Custom decorative dot -->
+                    <circle cx="138" cy="23" r="4.5" fill="#FF5E00" />
+                    <!-- Underline glow bar -->
+                    <rect x="5" y="34" width="138" height="3" rx="1.5" fill="url(#line-gradient)" />
+                </svg>
+            </a>
+
+            <!-- Navigation Links -->
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link active">Accueil</a></li>
+                    <li><a href="services.html" class="nav-link">Services</a></li>
+                    <li><a href="about.html" class="nav-link">À Propos</a></li>
+                    <li><a href="contact.html" class="nav-link nav-btn">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- Toggle Burger Menu (Mobile) -->
+            <button class="burger-menu" id="burger-menu" aria-label="Ouvrir le menu" aria-expanded="false">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero-section" id="accueil">
+            <div class="container hero-container-stacked">
+                <h1 class="hero-title-main animate-fade-in">
+                    Bienvenue dans l'univers <span class="text-orange">ObedTech</span>,<br>
+                    <span class="hero-title-sub">Transformez vos idées en <span class="text-gradient-orange">solutions
+                            numériques</span> et <span class="text-gradient-orange">digitales</span></span>
+                </h1>
+
+                <div class="hero-title-bars animate-fade-in">
+                    <span class="bar-orange-long"></span>
+                    <span class="bar-orange-short"></span>
+                </div>
+
+                <h2 class="hero-description animate-fade-in-delay">
+                    Concevoir des solutions innovantes, déployer des infrastructures fiables et propulser votre
+                    potentiel technologique.
+                </h2>
+                <div class="hero-visual-stacked animate-fade-in-delay">
+                    <div class="image-wrapper">
+                        <div class="visual-glow"></div>
+                        <img src="assets/hero.png"
+                            alt="Espace de travail moderne avec un ordinateur portable affichant du code"
+                            class="hero-img">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <section class="stats-section">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <span class="stat-number">5+</span>
+                        <span class="stat-label">Ans d'Expertise</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number">150+</span>
+                        <span class="stat-label">Projets Livrés</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number">99%</span>
+                        <span class="stat-label">Clients Satisfaits</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number">24/7</span>
+                        <span class="stat-label">Support Réactif</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Trust Logos / Technologies Section -->
+        <section class="partners-section">
+            <div class="container">
+                <div class="partners-wrapper">
+                    <span class="partners-title">Technologies &amp; Marques Partenaires</span>
+                    <div class="partners-grid">
+                        <div class="partner-logo">
+                            <span class="logo-text">DELL</span>
+                        </div>
+                        <div class="partner-logo">
+                            <span class="logo-text">HP</span>
+                        </div>
+                        <div class="partner-logo">
+                            <span class="logo-text">LENOVO</span>
+                        </div>
+                        <div class="partner-logo">
+                            <span class="logo-text">MICROSOFT</span>
+                        </div>
+                        <div class="partner-logo">
+                            <span class="logo-text">REACT</span>
+                        </div>
+                        <div class="partner-logo">
+                            <span class="logo-text">NODEJS</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Preview Section -->
+        <section class="services-preview-section">
+            <div class="container">
+                <div class="section-header">
+                    <div class="title-decor">
+                        <span class="line"></span>
+                        <span class="section-title">Nos Domaines d'Expertise</span>
+                        <span class="line"></span>
+                    </div>
+                    <p class="section-subtitle">Découvrez des solutions numériques de haute qualité adaptées à vos défis
+                        quotidiens.</p>
+                </div>
+
+                <div class="services-preview-grid">
+                    <!-- Service card 1 -->
+                    <div class="service-preview-card" style="position: relative;">
+                        <a href="web-development.html" aria-label="Création d'applications Web" style="position: absolute; inset: 0; z-index: 10;"></a>
+                        <div class="sp-icon">🌐</div>
+                        <h3>Création d'applications Web</h3>
+                        <p>Conception de sites internet et plateformes sur-mesure, réactifs, sécurisés et optimisés pour
+                            le référencement Google.</p>
+                        <span class="sp-link">
+                            En savoir plus
+                            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5"
+                                viewBox="0 0 24 24">
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                <polyline points="12 5 19 12 12 19"></polyline>
+                            </svg>
+                        </span>
+                    </div>
+                    <!-- Service card 2 -->
+                    <div class="service-preview-card" style="position: relative;">
+                        <a href="it-maintenance.html" aria-label="Maintenance Informatique" style="position: absolute; inset: 0; z-index: 10;"></a>
+                        <div class="sp-icon"
+                            style="background: var(--grad-secondary); box-shadow: var(--shadow-glow-orange);">🔧</div>
+                        <h3>Maintenance Informatique</h3>
+                        <p>Audit complet, dépannage rapide (SSD/RAM), suppression de virus, et contrats de maintenance
+                            pour professionnels.</p>
+                        <span class="sp-link sp-link-orange">
+                            En savoir plus
+                            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5"
+                                viewBox="0 0 24 24">
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                <polyline points="12 5 19 12 12 19"></polyline>
+                            </svg>
+                        </span>
+                    </div>
+                    <!-- Service card 3 -->
+                    <div class="service-preview-card" style="position: relative;">
+                        <a href="electronics-sales.html" aria-label="Vente de Matériel Informatique" style="position: absolute; inset: 0; z-index: 10;"></a>
+                        <div class="sp-icon">💻</div>
+                        <h3>Vente de Matériel Informatique &amp; Électronique<br><span
+                                style="font-size: 0.95rem; font-weight: 600; color: var(--color-primary); display: block; margin-top: 0.25rem;">(Laptops
+                                Professionnels Garantis)</span></h3>
+                        <p>Laptops professionnels garantis Dell, HP, Lenovo configurés prêts à l'emploi et accessoires
+                            certifiés d'origine.</p>
+                        <span class="sp-link">
+                            En savoir plus
+                            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5"
+                                viewBox="0 0 24 24">
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                <polyline points="12 5 19 12 12 19"></polyline>
+                            </svg>
+                        </span>
+                    </div>
+                    <!-- Service card 4 -->
+                    <div class="service-preview-card" style="position: relative;">
+                        <a href="it-training.html" aria-label="Formation Informatique" style="position: absolute; inset: 0; z-index: 10;"></a>
+                        <div class="sp-icon"
+                            style="background: var(--grad-secondary); box-shadow: var(--shadow-glow-orange);">🎓</div>
+                        <h3>Formation Informatique</h3>
+                        <p>Formations pratiques individuelles au Pack Office (Excel, Word) et initiation au
+                            développement de sites web.</p>
+                        <span class="sp-link sp-link-orange">
+                            En savoir plus
+                            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5"
+                                viewBox="0 0 24 24">
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                <polyline points="12 5 19 12 12 19"></polyline>
+                            </svg>
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us Section -->
+        <section class="why-choose-us-section">
+            <div class="container">
+                <div class="about-grid" style="align-items: stretch;">
+                    <div class="about-content">
+                        <span class="tagline">Nos points forts</span>
+                        <h2>Pourquoi faire confiance à ObedTech ?</h2>
+                        <p>Nous combinons rigueur technique, réactivité et sens de l'accompagnement pour vous offrir des
+                            solutions digitales performantes et durables qui répondent réellement à vos objectifs.</p>
+
+                        <div class="features-list" style="margin-top: 2rem;">
+                            <div class="feature-item">
+                                <div class="feature-bullet"></div>
+                                <div>
+                                    <span style="font-weight: 700; color: var(--color-text-main);">Expertise &amp;
+                                        Conseils d'Experts</span>
+                                    <p style="font-size: 0.95rem; color: var(--color-text-muted); margin-top: 0.25rem;">
+                                        Nous analysons vos besoins pour vous orienter vers les choix matériels ou
+                                        logiciels les plus pérennes.</p>
+                                </div>
+                            </div>
+                            <div class="feature-item" style="margin-top: 1.5rem;">
+                                <div class="feature-bullet" style="background-color: var(--color-primary);"></div>
+                                <div>
+                                    <span style="font-weight: 700; color: var(--color-text-main);">Support technique
+                                        ultra-réactif</span>
+                                    <p style="font-size: 0.95rem; color: var(--color-text-muted); margin-top: 0.25rem;">
+                                        Interventions rapides à domicile, dans nos ateliers ou à distance pour assurer
+                                        votre continuité.</p>
+                                </div>
+                            </div>
+                            <div class="feature-item" style="margin-top: 1.5rem;">
+                                <div class="feature-bullet"></div>
+                                <div>
+                                    <span style="font-weight: 700; color: var(--color-text-main);">Matériel informatique
+                                        garanti</span>
+                                    <p style="font-size: 0.95rem; color: var(--color-text-muted); margin-top: 0.25rem;">
+                                        Tous nos appareils et pièces de rechange sont testés sous stress rigoureux avant
+                                        de vous être remis.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="wcu-badges-grid">
+                        <div class="wcu-card">
+                            <div class="wcu-card-icon">🚀</div>
+                            <h4>Solutions sur-mesure</h4>
+                            <p>Aucun modèle générique, chaque site internet ou infrastructure est configuré selon vos
+                                exigences exactes.</p>
+                        </div>
+                        <div class="wcu-card">
+                            <div class="wcu-card-icon" style="color: var(--color-secondary);">🛡️</div>
+                            <h4>Sécurité des données</h4>
+                            <p>Intégration systématique des meilleures pratiques de sauvegarde de données et de
+                                pare-feux réseau.</p>
+                        </div>
+                        <div class="wcu-card">
+                            <div class="wcu-card-icon" style="color: var(--color-secondary);">🤝</div>
+                            <h4>Accompagnement continu</h4>
+                            <p>Nous restons à vos côtés après la livraison grâce à un service après-vente dévoué et des
+                                conseils d'évolution.</p>
+                        </div>
+                        <div class="wcu-card">
+                            <div class="wcu-card-icon">💡</div>
+                            <h4>Prix transparents</h4>
+                            <p>Des tarifs clairs, détaillés et sans coûts cachés, adaptés aux professionnels et aux
+                                particuliers.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="testimonials-section">
+            <div class="container">
+                <div class="section-header">
+                    <div class="title-decor">
+                        <span class="line" style="background-color: var(--color-primary);"></span>
+                        <span class="section-title">Avis de nos Clients</span>
+                        <span class="line" style="background-color: var(--color-primary);"></span>
+                    </div>
+                    <p class="section-subtitle">La satisfaction de nos partenaires est notre plus grande motivation au
+                        quotidien.</p>
+                </div>
+
+                <div class="testimonials-grid">
+                    <!-- Testimonial 1 -->
+                    <div class="testimonial-card">
+                        <div class="t-stars">★★★★★</div>
+                        <p class="t-quote">« ObedTech a entièrement conçu le site internet de notre entreprise. Le site
+                            est d'une rapidité incroyable et très facile à prendre en main. Une équipe réactive et à
+                            l'écoute ! »</p>
+                        <div class="t-author">
+                            <strong>Christian M.</strong>
+                            <span>Directeur de Cabinet</span>
+                        </div>
+                    </div>
+                    <!-- Testimonial 2 -->
+                    <div class="testimonial-card">
+                        <div class="t-stars" style="color: var(--color-secondary);">★★★★★</div>
+                        <p class="t-quote">« Mon ordinateur portable professionnel était extrêmement ralenti. Après
+                            l'intervention d'ObedTech pour un nettoyage et un upgrade SSD, il est redevenu rapide comme
+                            neuf ! »</p>
+                        <div class="t-author">
+                            <strong>Sarah K.</strong>
+                            <span>Formatrice indépendante</span>
+                        </div>
+                    </div>
+                    <!-- Testimonial 3 -->
+                    <div class="testimonial-card">
+                        <div class="t-stars">★★★★★</div>
+                        <p class="t-quote">« J'ai acheté deux ordinateurs portables Dell reconditionnés chez eux pour
+                            mon bureau. Le matériel est impeccable et la garantie fournie m'a beaucoup rassurée. Je
+                            recommande ! »</p>
+                        <div class="t-author">
+                            <strong>Jean-Paul B.</strong>
+                            <span>Entrepreneur</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="faq-section">
+            <div class="container">
+                <div class="section-header">
+                    <div class="title-decor">
+                        <span class="line"></span>
+                        <span class="section-title">Questions Fréquentes</span>
+                        <span class="line"></span>
+                    </div>
+                    <p class="section-subtitle">Retrouvez les réponses à vos principales questions sur ObedTech.</p>
+                </div>
+
+                <div class="faq-grid">
+                    <details class="faq-card">
+                        <summary class="faq-question">
+                            <span>Quels types de sites internet pouvez-vous concevoir ?</span>
+                            <span class="faq-icon-arrow">+</span>
+                        </summary>
+                        <div class="faq-answer">
+                            <p>Nous concevons une large gamme de solutions web : sites vitrines professionnels pour
+                                présenter votre activité, boutiques en ligne e-commerce sécurisées, blogs d'information,
+                                et applications web complexes sur-mesure adaptées à vos processus internes.</p>
+                        </div>
+                    </details>
+
+                    <details class="faq-card">
+                        <summary class="faq-question">
+                            <span>Proposez-vous une garantie sur le matériel informatique vendu ?</span>
+                            <span class="faq-icon-arrow">+</span>
+                        </summary>
+                        <div class="faq-answer">
+                            <p>Oui, absolument. Tous nos ordinateurs portables (neufs ou reconditionnés professionnels
+                                Dell, HP, Lenovo) et nos équipements électroniques bénéficient d'une garantie matérielle
+                                de base avec service après-vente dédié en cas de problème.</p>
+                        </div>
+                    </details>
+
+                    <details class="faq-card">
+                        <summary class="faq-question">
+                            <span>Comment se déroule la maintenance informatique à distance ou sur site ?</span>
+                            <span class="faq-icon-arrow">+</span>
+                        </summary>
+                        <div class="faq-answer">
+                            <p>Pour les pannes logicielles mineures, nous intervenons rapidement à distance via un
+                                logiciel sécurisé de prise en main. Pour les pannes matérielles, le remplacement de
+                                pièces (SSD, RAM, clavier) ou la maintenance de parcs de serveurs, nos techniciens se
+                                déplacent dans vos locaux ou reçoivent le matériel dans nos ateliers.</p>
+                        </div>
+                    </details>
+
+                    <details class="faq-card">
+                        <summary class="faq-question">
+                            <span>Vos formations pratiques s'adressent-elles aux débutants ?</span>
+                            <span class="faq-icon-arrow">+</span>
+                        </summary>
+                        <div class="faq-answer">
+                            <p>Oui. Nos formations (Pack Office Excel/Word, initiation au développement Web) sont
+                                entièrement personnalisées. Nous accueillons les grands débutants souhaitant acquérir
+                                des compétences de base tout comme les personnes intermédiaires voulant automatiser des
+                                tâches ou maîtriser le codage.</p>
+                        </div>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <!-- Home CTA Section -->
+        <section class="home-cta-section">
+            <div class="container text-center">
+                <h2>Prêt(e) à lancer votre projet technologique ?</h2>
+                <p>Contactez nos experts dès aujourd'hui pour une estimation gratuite ou pour poser vos questions.</p>
+                <div class="home-cta-buttons"
+                    style="display: flex; gap: 1.5rem; justify-content: center; margin-top: 2rem; flex-wrap: wrap;">
+                    <a href="https://wa.me/243980860070?text=Bonjour%20ObedTech,%20je%20souhaite%20en%20savoir%20plus%20sur%20vos%20services%20!"
+                        target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp"
+                        style="padding: 0.85rem 2rem;">
+                        Discuter sur WhatsApp
+                        <svg class="btn-icon" width="16" height="16" fill="none" stroke="currentColor"
+                            stroke-width="2.5" viewBox="0 0 24 24">
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                            <polyline points="12 5 19 12 12 19"></polyline>
+                        </svg>
+                    </a>
+                    <a href="contact.html" class="btn btn-secondary"
+                        style="border-color: var(--color-bg-white); color: var(--color-bg-white); padding: 0.85rem 2rem;">
+                        Nous écrire
+                        <svg class="btn-icon" width="16" height="16" fill="none" stroke="currentColor"
+                            stroke-width="2.5" viewBox="0 0 24 24">
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                            <polyline points="12 5 19 12 12 19"></polyline>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Clean Shared Footer -->
+    <footer class="simple-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-info">
+                    <h3>ObedTech</h3>
+                    <p>Solutions numériques et digitales sur mesure.</p>
+                </div>
+                <div class="footer-links">
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="about.html">À Propos</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-socials">
+                    <div class="social-icons">
+                        <a href="https://facebook.com" class="social-icon fb" target="_blank" rel="noopener noreferrer"
+                            aria-label="Facebook"><svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M9 8H7v3h2v9h4v-9h3.6l.4-3H13V6c0-.5.5-1 1-1h3V2h-4c-2.8 0-5 2.2-5 5v1z" />
+                            </svg></a>
+                        <a href="https://youtube.com" class="social-icon yt" target="_blank" rel="noopener noreferrer"
+                            aria-label="YouTube"><svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M23.5 12.4c0 0-.2-1.7-.9-2.5a3.1 3.1 0 0 0-2.2-2.2C18.4 7.2 12 7.2 12 7.2s-6.4 0-8.4.5a3.1 3.1 0 0 0-2.2 2.2c-.7.8-.9 2.5-.9 2.5s-.2 1.6-.2 3.2v1.5c0 1.6.2 3.2.2 3.2s.2 1.7.9 2.5a3.1 3.1 0 0 0 2.2 2.2c2 .5 8.4.5 8.4.5s6.4 0 8.4-.5a3.1 3.1 0 0 0 2.2-2.2c.7-.8.9-2.5.9-2.5s.2-1.6.2-3.2v-1.5c0-1.6-.2-3.2-.2-3.2zM9.5 15.6V8.4l6.3 3.6-6.3 3.6z" />
+                            </svg></a>
+                        <a href="https://instagram.com" class="social-icon ig" target="_blank" rel="noopener noreferrer"
+                            aria-label="Instagram"><svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M12 2.1c3.2 0 3.6 0 4.9.1 1.2.1 1.8.3 2.2.5.6.2 1 .5 1.4 1 .5.4.8.8 1 1.4.2.4.4 1 .5 2.2.1 1.3.1 1.6.1 4.9s0 3.6-.1 4.9c-.1 1.2-.3 1.8-.5 2.2-.2.6-.5 1-1 1.4-.4.5-.8.8-1.4 1-.4.2-1 .4-2.2.5-1.3.1-1.6.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.8-.3-2.2-.5-.6-.2-1-.5-1.4-1-.5-.4-.8-.8-1-1.4-.2-.4-.4-1-.5-2.2-.1-1.3-.1-1.6-.1-4.9s0-3.6.1-4.9c.1-1.2.3-1.8.5-2.2.2-.6.5-1 1-1.4.4-.5.8-.8 1.4-1 .4-.2 1-.4 2.2-.5 1.3-.1 1.6-.1 4.9-.1M12 0C8.7 0 8.3 0 7 0 5.8.1 4.9.3 4.1.6c-.8.3-1.5.8-2.2 1.5S.9 3.3.6 4.1c-.3.8-.5 1.7-.5 2.9C0 8.3 0 8.7 0 12s0 3.7.1 5c.1 1.2.3 2.1.6 2.9.3.8.8 1.5 1.5 2.2s1.4 1.2 2.2 1.5c.8.3 1.7.5 2.9.5 1.3.1 1.7.1 5 .1s3.7 0 5-.1c1.2-.1 2.1-.3 2.9-.6.8-.3 1.5-.8 2.2-1.5s1.2-1.4 1.5-2.2c.3-.8.5-1.7.5-2.9.1-1.3.1-1.7.1-5s0-3.7-.1-5c-.1-1.2-.3-2.1-.6-2.9-.3-.8-.8-1.5-1.5-2.2s-1.4-1.2-2.2-1.5c-.8-.3-1.7-.5-2.9-.5-1.3-.1-1.7-.1-5-.1zM12 5.8a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4zM12 16c-2.2 0-4-1.8-4-4s1.8-4 4-4 4 1.8 4 4-1.8 4-4 4zm6.4-10.4a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z" />
+                            </svg></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 ObedTech. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript File -->
+    <script src="app.js"></script>
+</body>
+
+</html>

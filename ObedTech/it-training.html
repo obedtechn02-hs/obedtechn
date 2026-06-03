@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="ObedTech - Formations informatiques pratiques, bureautique Pack Office (Word, Excel) et développement d'applications web.">
+    <title>Formation informatique | ObedTech</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- CSS Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header / Navigation -->
+    <header class="header">
+        <div class="container navbar-container">
+            <a href="index.html" class="logo" id="nav-logo" aria-label="ObedTech Accueil">
+                <!-- Premium SVG Logo -->
+                <svg width="180" height="40" viewBox="0 0 180 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="blue-gradient" x1="0" y1="0" x2="1" y2="0">
+                            <stop offset="0%" stop-color="#0066FF" />
+                            <stop offset="100%" stop-color="#0052D4" />
+                        </linearGradient>
+                        <linearGradient id="orange-gradient" x1="0" y1="0" x2="1" y2="0">
+                            <stop offset="0%" stop-color="#FF5E00" />
+                            <stop offset="100%" stop-color="#FF8C00" />
+                        </linearGradient>
+                        <linearGradient id="line-gradient" x1="0" y1="0" x2="1" y2="0">
+                            <stop offset="0%" stop-color="#0066FF" />
+                            <stop offset="50%" stop-color="#FF5E00" />
+                            <stop offset="100%" stop-color="#FF5E00" stop-opacity="0" />
+                        </linearGradient>
+                    </defs>
+                    <text x="5" y="28" font-family="'Outfit', sans-serif" font-weight="800" font-size="26"
+                        fill="url(#blue-gradient)">Obed</text>
+                    <text x="72" y="28" font-family="'Outfit', sans-serif" font-weight="800" font-size="26"
+                        fill="url(#orange-gradient)">Tech</text>
+                    <!-- Custom decorative dot -->
+                    <circle cx="138" cy="23" r="4.5" fill="#FF5E00" />
+                    <!-- Underline glow bar -->
+                    <rect x="5" y="34" width="138" height="3" rx="1.5" fill="url(#line-gradient)" />
+                </svg>
+            </a>
+
+            <!-- Navigation Links -->
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Accueil</a></li>
+                    <li><a href="services.html" class="nav-link active">Services</a></li>
+                    <li><a href="about.html" class="nav-link">À Propos</a></li>
+                    <li><a href="contact.html" class="nav-link nav-btn">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- Toggle Burger Menu (Mobile) -->
+            <button class="burger-menu" id="burger-menu" aria-label="Ouvrir le menu" aria-expanded="false">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Subpage Hero Header -->
+    <section class="subpage-hero">
+        <div class="container">
+            <h1 class="animate-fade-in">Nos Services</h1>
+            <p class="animate-fade-in-delay">Formation Informatique &amp; Programmation</p>
+            <div class="hero-line-accent" style="margin: 1.5rem auto 0 auto;"></div>
+        </div>
+    </section>
+
+    <main>
+        <!-- Service Details Layout Section -->
+        <section class="services-page-section" style="background-color: var(--color-bg-white); padding: 4rem 0 6rem 0;">
+            <div class="container">
+                <!-- Back Link -->
+                <a href="services.html" style="display: inline-flex; align-items: center; gap: 0.5rem; color: var(--color-secondary); font-weight: 700; margin-bottom: 3rem; transition: transform var(--transition-fast);" onmouseover="this.style.transform='translateX(-5px)'" onmouseout="this.style.transform='none'">
+                    <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                        <line x1="19" y1="12" x2="5" y2="12"></line>
+                        <polyline points="12 19 5 12 12 5"></polyline>
+                    </svg>
+                    Retour aux services
+                </a>
+
+                <div class="panel-grid" style="opacity: 1; transform: none;">
+                    <div class="panel-info">
+                        <span class="panel-tag" style="background-color: rgba(255, 94, 0, 0.1); color: var(--color-secondary);">Compétences &amp; Avenir</span>
+                        <h2>Formation Informatique &amp; Programmation</h2>
+                        <p class="panel-desc">Développez des compétences solides et immédiatement applicables en entreprise grâce à nos cours d'initiation et de perfectionnement axés à 90% sur la pratique.</p>
+                        
+                        <div class="panel-highlights">
+                            <h3>Nos cursus de formation</h3>
+                            <ul class="highlights-list">
+                                <li>
+                                    <span class="hl-icon">📊</span>
+                                    <div>
+                                        <strong>Bureautique &amp; Outils Professionnels</strong>
+                                        <p>Maîtrisez Word, Excel, PowerPoint pour vos rapports, analyses et présentations.</p>
+                                    </div>
+                                </li>
+                                <li>
+                                    <span class="hl-icon">🧠</span>
+                                    <div>
+                                        <strong>Initiation à la Programmation &amp; Dev Web</strong>
+                                        <p>Apprenez les bases solides du Web : algorithmique, HTML5, CSS3 et JavaScript.</p>
+                                    </div>
+                                </li>
+                                <li>
+                                    <span class="hl-icon">🎓</span>
+                                    <div>
+                                        <strong>Accompagnement Individuel &amp; Certifiant</strong>
+                                        <p>Projets réels de fin d'études et mentorat personnalisé pour garantir votre réussite.</p>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="methodology-section">
+                            <h3>Déroulement de votre cursus</h3>
+                            <div class="methodology-steps">
+                                <div class="m-step">
+                                    <span class="step-num" style="background-color: var(--color-secondary);">1</span>
+                                    <span>Évaluation du niveau &amp; Choix du cursus</span>
+                                </div>
+                                <div class="m-step">
+                                    <span class="step-num" style="background-color: var(--color-secondary);">2</span>
+                                    <span>Cours théoriques brefs et travaux dirigés</span>
+                                </div>
+                                <div class="m-step">
+                                    <span class="step-num" style="background-color: var(--color-secondary);">3</span>
+                                    <span>Conception de projets pratiques personnels</span>
+                                </div>
+                                <div class="m-step">
+                                    <span class="step-num" style="background-color: var(--color-secondary);">4</span>
+                                    <span>Examen final &amp; Remise de certificat</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="panel-visual">
+                        <div class="tech-stack-card" style="border-top: 4px solid var(--color-secondary);">
+                            <h3>Compétences Enseignées</h3>
+                            <div class="tech-grid">
+                                <span class="tech-badge tech-badge-orange" style="background-color: rgba(255, 94, 0, 0.05); border-color: rgba(255, 94, 0, 0.15); color: var(--color-secondary);">Microsoft Excel (Bases &amp; Pro)</span>
+                                <span class="tech-badge tech-badge-orange" style="background-color: rgba(255, 94, 0, 0.05); border-color: rgba(255, 94, 0, 0.15); color: var(--color-secondary);">Microsoft Word &amp; PPT</span>
+                                <span class="tech-badge tech-badge-orange" style="background-color: rgba(255, 94, 0, 0.05); border-color: rgba(255, 94, 0, 0.15); color: var(--color-secondary);">HTML5 / CSS3 Structure</span>
+                                <span class="tech-badge tech-badge-orange" style="background-color: rgba(255, 94, 0, 0.05); border-color: rgba(255, 94, 0, 0.15); color: var(--color-secondary);">Bases du JavaScript</span>
+                                <span class="tech-badge tech-badge-orange" style="background-color: rgba(255, 94, 0, 0.05); border-color: rgba(255, 94, 0, 0.15); color: var(--color-secondary);">Algorithmique simple</span>
+                                <span class="tech-badge tech-badge-orange" style="background-color: rgba(255, 94, 0, 0.05); border-color: rgba(255, 94, 0, 0.15); color: var(--color-secondary);">Internet &amp; Mails Pro</span>
+                                <span class="tech-badge tech-badge-orange" style="background-color: rgba(255, 94, 0, 0.05); border-color: rgba(255, 94, 0, 0.15); color: var(--color-secondary);">Initiation Windows &amp; Mac</span>
+                                <span class="tech-badge tech-badge-orange" style="background-color: rgba(255, 94, 0, 0.05); border-color: rgba(255, 94, 0, 0.15); color: var(--color-secondary);">Pratique sur cas concrets</span>
+                            </div>
+                        </div>
+                        <div class="cta-box-whatsapp" style="border-color: rgba(255, 94, 0, 0.15);">
+                            <h4>Prêt(e) à vous former ?</h4>
+                            <p>Réservez votre place pour la prochaine session ou obtenez des conseils sur le choix du module.</p>
+                            <a href="https://wa.me/243980860070?text=Bonjour%20ObedTech,%20je%20souhaite%20avoir%20des%20informations%20ou%20m'inscrire%20%C3%A0%20vos%20formations%20informatiques%20!" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp" style="width: 100%; margin-top: 1rem;">
+                                S'inscrire / Poser des questions
+                                <svg class="btn-icon" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                    <polyline points="12 5 19 12 12 19"></polyline>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Clean Shared Footer -->
+    <footer class="simple-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-info">
+                    <h3>ObedTech</h3>
+                    <p>Solutions numériques et digitales sur mesure.</p>
+                </div>
+                <div class="footer-links">
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="about.html">À Propos</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-socials">
+                    <div class="social-icons">
+                        <a href="https://facebook.com" class="social-icon fb" target="_blank" rel="noopener noreferrer"
+                            aria-label="Facebook"><svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M9 8H7v3h2v9h4v-9h3.6l.4-3H13V6c0-.5.5-1 1-1h3V2h-4c-2.8 0-5 2.2-5 5v1z" />
+                            </svg></a>
+                        <a href="https://youtube.com" class="social-icon yt" target="_blank" rel="noopener noreferrer"
+                            aria-label="YouTube"><svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M23.5 12.4c0 0-.2-1.7-.9-2.5a3.1 3.1 0 0 0-2.2-2.2C18.4 7.2 12 7.2 12 7.2s-6.4 0-8.4.5a3.1 3.1 0 0 0-2.2 2.2c-.7.8-.9 2.5-.9 2.5s-.2 1.6-.2 3.2v1.5c0 1.6.2 3.2.2 3.2s.2 1.7.9 2.5a3.1 3.1 0 0 0 2.2 2.2c2 .5 8.4.5 8.4.5s6.4 0 8.4-.5a3.1 3.1 0 0 0 2.2-2.2c.7-.8.9-2.5.9-2.5s.2-1.6.2-3.2v-1.5c0-1.6-.2-3.2-.2-3.2zM9.5 15.6V8.4l6.3 3.6-6.3 3.6z" />
+                            </svg></a>
+                        <a href="https://instagram.com" class="social-icon ig" target="_blank" rel="noopener noreferrer"
+                            aria-label="Instagram"><svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M12 2.1c3.2 0 3.6 0 4.9.1 1.2.1 1.8.3 2.2.5.6.2 1 .5 1.4 1 .5.4.8.8 1 1.4.2.4.4 1 .5 2.2.1 1.3.1 1.6.1 4.9s0 3.6-.1 4.9c-.1 1.2-.3 1.8-.5 2.2-.2.6-.5 1-1 1.4-.4.5-.8.8-1.4 1-.4.2-1 .4-2.2.5-1.3.1-1.6.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.8-.3-2.2-.5-.6-.2-1-.5-1.4-1-.5-.4-.8-.8-1-1.4-.2-.4-.4-1-.5-2.2-.1-1.3-.1-1.6-.1-4.9s0-3.6.1-4.9c.1-1.2.3-1.8.5-2.2.2-.6.5-1 1-1.4.4-.5.8-.8 1.4-1 .4-.2 1-.4 2.2-.5 1.3-.1 1.6-.1 4.9-.1M12 0C8.7 0 8.3 0 7 0 5.8.1 4.9.3 4.1.6c-.8.3-1.5.8-2.2 1.5S.9 3.3.6 4.1c-.3.8-.5 1.7-.5 2.9C0 8.3 0 8.7 0 12s0 3.7.1 5c.1 1.2.3 2.1.6 2.9.3.8.8 1.5 1.5 2.2s1.4 1.2 2.2 1.5c.8.3 1.7.5 2.9.5 1.3.1 1.7.1 5 .1s3.7 0 5-.1c1.2-.1 2.1-.3 2.9-.6.8-.3 1.5-.8 2.2-1.5s1.2-1.4 1.5-2.2c.3-.8.5-1.7.5-2.9.1-1.3.1-1.7.1-5s0-3.7-.1-5c-.1-1.2-.3-2.1-.6-2.9-.3-.8-.8-1.5-1.5-2.2s-1.4-1.2-2.2-1.5c-.8-.3-1.7-.5-2.9-.5-1.3-.1-1.7-.1-5-.1zM12 5.8a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4zM12 16c-2.2 0-4-1.8-4-4s1.8-4 4-4 4 1.8 4 4-1.8 4-4 4zm6.4-10.4a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z" />
+                            </svg></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 ObedTech. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript File -->
+    <script src="app.js"></script>
+</body>
+
+</html>
